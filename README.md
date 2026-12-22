@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0275-h-index-ii) |
 | [0354-russian-doll-envelopes](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0410-split-array-largest-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0733-flood-fill](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0733-flood-fill) |
 | [0825-max-increase-to-keep-city-skyline](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0825-max-increase-to-keep-city-skyline) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0070-climbing-stairs) |
 | [0354-russian-doll-envelopes](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0410-split-array-largest-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -188,4 +190,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0733-flood-fill) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
