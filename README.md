@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0162-find-peak-element) |
+| [0216-combination-sum-iii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0216-combination-sum-iii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0274-h-index](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0275-h-index-ii) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
