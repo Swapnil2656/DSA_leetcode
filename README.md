@@ -214,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/Swapnil2656/DSA_leetcode/tree/master/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
