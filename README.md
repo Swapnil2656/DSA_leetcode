@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0047-permutations-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0066-plus-one) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0047-permutations-ii) |
 | [0274-h-index](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0274-h-index) |
 | [0354-russian-doll-envelopes](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0354-russian-doll-envelopes) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/Swapnil2656/DSA_leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0047-permutations-ii) |
 | [0090-subsets-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
