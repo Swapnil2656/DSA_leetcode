@@ -1,38 +1,43 @@
 class Solution {
-    public List<List<String>> solveNQueens(int n) {
-        List<List<String>> ans = new ArrayList<>();
-        char[][] board = new char[n][n];
-        for (int i = 0; i < n; i++) {
-            Arrays.fill(board[i], '.');
-        }
-        backtrack(0, board, ans, n);
-        return ans;
-    }
-    void backtrack(int row, char[][] board, List<List<String>> ans, int n) {
-        if (row == n) {
+
+    public void solve(int r, int n, char[][] board, boolean[] col, boolean[] d1, boolean[] d2, List<List<String>> res) {
+        if(r == n){
             List<String> list = new ArrayList<>();
-            for (int i = 0; i < n; i++) {
-                list.add(new String(board[i]));
-            }
-            ans.add(list);
+
+            for(char[] row : board) list.add(new String(row));
+
+            res.add(list);
             return;
         }
-        for (int col = 0; col < n; col++) {
-            if (isSafe(row, col, board, n)) {
-                board[row][col] = 'Q';
-                backtrack(row + 1, board, ans, n);
-                board[row][col] = '.';
-            }
+
+        for(int c = 0; c < n; c++){
+            int x = r + c, y = r - c + n;
+
+            if(col[c] || d1[x] || d2[y]) continue;
+
+            board[r][c] = 'Q';
+            col[c] = d1[x] = d2[y] = true;
+
+            solve(r + 1, n, board, col, d1, d2, res);
+
+            board[r][c] = '.';
+            col[c] = d1[x] = d2[y] = false;
+
         }
     }
-    boolean isSafe(int row, int col, char[][] board, int n) {
-        for (int i = 0; i < row; i++) {
-            if (board[i][col] == 'Q') return false;
-            int left = col - (row - i);
-            int right = col + (row - i);
-            if (left >= 0 && board[i][left] == 'Q') return false;
-            if (right < n && board[i][right] == 'Q') return false;
-        }
-        return true;
+
+    public List<List<String>> solveNQueens(int n) {
+        List<List<String>> res = new ArrayList<>();
+
+        char[][] board = new char[n][n];
+        boolean[] col = new boolean[n];
+        boolean[] d1 = new boolean[2 * n];
+        boolean[] d2 = new boolean[2 * n];
+
+        for(char[] row : board) Arrays.fill(row, '.');
+
+        solve(0, n, board, col, d1, d2, res);
+
+        return res;
     }
 }
