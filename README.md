@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0052-n-queens-ii) |
 | [0090-subsets-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
@@ -227,4 +228,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
