@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0047-permutations-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0066-plus-one) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0494-target-sum) |
@@ -221,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1916-find-center-of-star-graph](https://github.com/Swapnil2656/DSA_leetcode/tree/master/1916-find-center-of-star-graph) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Swapnil2656/DSA_leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
